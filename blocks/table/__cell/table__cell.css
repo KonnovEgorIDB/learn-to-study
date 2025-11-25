@@ -1,0 +1,7 @@
+.table__cell{
+  width: 250px;
+  /* border: #2f80ed 2px solid; */
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}

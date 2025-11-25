@@ -1,0 +1,9 @@
+.footer__column-link{
+  color: white;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  text-decoration: none;
+  margin-top: 0;
+  margin-bottom: 0;
+}

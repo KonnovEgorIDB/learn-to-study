@@ -1,0 +1,10 @@
+.section-title{
+  margin-top: 0;
+  margin-bottom: 0;
+  /* border: #2f80ed 2px solid; */
+  text-align: center;
+  line-height: 1.15;
+  font-size: 60px;
+  font-weight: 600;
+  width: 60%;
+}

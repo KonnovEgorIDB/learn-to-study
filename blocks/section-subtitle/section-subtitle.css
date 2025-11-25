@@ -1,0 +1,10 @@
+.section-subtitle{
+  /* border: #2f80ed 2px solid; */
+  text-align: center;
+  line-height: 34px;
+  font-size: 24px;
+  font-weight: normal;
+  width: 60%;
+  margin-top: 20px;
+  margin-bottom: 0;
+}

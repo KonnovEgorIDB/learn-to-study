@@ -1,0 +1,7 @@
+.video{
+  width: 80%;
+  height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
